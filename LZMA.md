@@ -1,14 +1,14 @@
-# DESCRIPTION
+## DESCRIPTION
 LZMA is a lossless compression algorithm.
 
 
-# SDK LOCATION
+## SDK LOCATION
 utils/lzma/C/
 
 
-# FUNCTIONS
+## FUNCTIONS
 TODO: Populate the function list
 
 
-# EXAMPLES
+## EXAMPLES
 TODO: Populate the examples after the function list
