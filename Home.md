@@ -21,5 +21,7 @@ This is a quick guide for getting the SDK easily setup on your PC and setting th
 This is a list of useful repos to also use along side this SDK.
 
 [GARRYSMOD_COMMON](https://github.com/danielga/garrysmod_common)
+
 [DETOURING](https://github.com/danielga/detouring)
+
 [SCANNING](https://github.com/danielga/scanning)
